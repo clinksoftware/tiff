@@ -14,7 +14,7 @@ import (
 	"os"
 	"path/filepath"
 
-	tiff "github.com/chai2010/tiff"
+	tiff "github.com/clinksoftware/tiff"
 )
 
 var files = []string{

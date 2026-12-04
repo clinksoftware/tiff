@@ -33,7 +33,7 @@ Example:
 		"log"
 		"path/filepath"
 
-		tiff "github.com/chai2010/tiff"
+		tiff "github.com/clinksoftware/tiff"
 	)
 
 	func main() {
